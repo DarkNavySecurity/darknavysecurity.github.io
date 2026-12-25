@@ -143,6 +143,7 @@ languages:
     weight: 1
   zh:
     contentDir: content/zh
+    hasCJKLanguage: true
     disabled: false
     label: Chinese
     weight: 2
