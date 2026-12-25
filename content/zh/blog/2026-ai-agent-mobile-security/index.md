@@ -2,9 +2,11 @@
 title = "2026 AI 智能体手机安全技术报告"
 date = 2026-12-25T09:00:00+08:00
 draft = false
+summary = "DARKNAVY《2026 AI 智能体手机安全技术报告》：系统梳理移动端智能体的典型架构与信任边界、七类新型攻击场景与分级最佳实践。"
 description = "DARKNAVY《2026 AI 智能体手机安全技术报告》：系统梳理移动端智能体的典型架构与信任边界、七类新型攻击场景与分级最佳实践。"
 tags = ["AI 安全", "移动安全", "智能体"]
 categories = ["研究报告"]
+images = ["attachments/report-cover.png"]
 +++
 
 <style>
