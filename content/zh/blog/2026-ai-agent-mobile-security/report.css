@@ -1,0 +1,199 @@
+/* 封面下方的 PDF 下载入口 */
+.post-content > img[fetchpriority="high"] + p {
+  margin: 26px 0 30px;
+}
+
+.post-content > img[fetchpriority="high"] + p a {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 1px solid #60a5fa;
+  border-radius: 6px;
+  color: #60a5fa;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-content h3.scene-title {
+  margin-top: 52px;
+}
+
+/* 目录采用独立卡片，标题和编号统一对齐。 */
+.post-content nav.toc {
+  margin: 28px 0 48px;
+  padding: 24px 28px 26px;
+  border: 1px solid rgba(99, 179, 255, .14);
+  border-radius: 22px;
+  background: rgba(7, 16, 38, .82);
+}
+
+.post-content nav.toc h2 {
+  margin: 0 0 18px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid rgba(148, 163, 184, .18);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.post-content nav.toc ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.post-content nav.toc li {
+  margin: 9px 0;
+  padding-left: 4px;
+  line-height: 1.65;
+}
+
+.post-content nav.toc a {
+  color: rgba(219, 234, 254, .9);
+  text-decoration: none;
+  box-shadow: none;
+}
+
+.post-content nav.toc a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* 每项由标题和说明两段组成的列表，在宽屏上分栏展示。 */
+.post-content > ul:has(> li > p + p) {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 16px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-single .post-content > ul > li:has(> p + p),
+.post-content > ul > li > p:first-child {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.post-content > ul > li > p + p {
+  margin-bottom: var(--content-gap);
+}
+
+/* 正文蓝点列表，保留目录和攻击路径的原生列表样式 */
+.post-content > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-content > ul > li:not(:has(> p + p)) {
+  position: relative;
+  padding-left: 24px;
+  margin: 12px 0;
+}
+
+.post-content > ul > li:not(:has(> p + p))::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: .85em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #3b5bdb;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* 权限设置截图的三列图注分别对齐各自的屏幕 */
+.post-single .post-content figure > .dn-fig3 {
+  position: relative;
+  display: block;
+  height: 46px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #8a8a8a;
+}
+
+.dn-fig3 span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.dn-fig3 span:nth-child(1) { left: 8.36%; }
+.dn-fig3 span:nth-child(2) { left: 50.36%; }
+.dn-fig3 span:nth-child(3) { left: 92%; }
+
+@media (max-width: 760px) {
+  .post-content > ul:has(> li > p + p) { grid-auto-flow: row; }
+
+  .post-content nav.toc {
+    margin: 24px 0 38px;
+    padding: 20px 18px 22px;
+  }
+
+  .post-content nav.toc h2 {
+    margin-bottom: 14px;
+    padding-bottom: 11px;
+  }
+
+  .post-content nav.toc ol {
+    padding-left: 1.35rem;
+  }
+
+  .post-single .post-content figure > .dn-fig3 {
+    position: static;
+    height: auto;
+  }
+
+  .dn-fig3 span {
+    position: static;
+    transform: none;
+    display: block;
+    white-space: normal;
+    margin-top: 6px;
+  }
+}
+
+.refs {
+  margin: 44px 0 10px;
+  padding-top: 22px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.post-content .refs h4 {
+  font-size: 15px;
+  color: #0f2847;
+  margin: 0 0 10px;
+}
+
+.post-content .refs p {
+  font-size: 12.5px;
+  line-height: 2;
+  color: #5b6779;
+  margin: 0;
+}
+
+/* 报告信息按列显示字段名 */
+#meta table :is(th, td):first-child {
+  padding: 6px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, .15);
+  background: rgba(255, 255, 255, .05);
+  font-weight: 600;
+}
+
+#meta table th + th {
+  padding: 8px 5px;
+  border-bottom: 1px solid var(--border);
+  background: transparent;
+  font-weight: normal;
+}
